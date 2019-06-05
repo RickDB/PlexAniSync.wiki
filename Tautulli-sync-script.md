@@ -1,4 +1,4 @@
-Below steps shows you how to setup [Tautulli](https://tautulli.com/) to push AniList watch updates instantly upon completing an episode.
+Below steps shows you how to setup [Tautulli](https://tautulli.com/) to push AniList watch updates instantly upon completing of an episode.
 
 ## Step 1
 
