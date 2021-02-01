@@ -32,7 +32,7 @@ Set the argument for `Playback Stop` to `"{show_name}"` (with single or double q
 
 ## Step 6
 
-Click on `Show Advanced` in Tautulli and navigate to `Notifications & Newsletters`, tick the `Allow Consecutive Notifications`
+Click on `Show Advanced` in Tautulli and navigate to `Notifications & Newsletters`, tick the `Allow Playback Stop Notifications Exceeding Watched Percent` checkbox
 
 ![Step 5](https://github.com/RickDB/PlexAniSync/blob/master/Examples/Tautulli%20Sync/Tautulli_sync_Step_5.JPG)
 
