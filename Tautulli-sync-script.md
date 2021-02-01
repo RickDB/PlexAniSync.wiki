@@ -9,6 +9,7 @@ Navigate to Tautulli `settings -> Notification Agents` and click on the `+` sign
 ## Step 2
 
 Set your script folder to the PlexAniSync project directory and select `TautulliSyncHelper.py` as the script file.
+
 Only if you want to use headless Python copy `TautulliSyncHelper.py` to `TautulliSyncHelper.pyw` and use `TautulliSyncHelper.pyw` as the script file instead.
 
 ![Step 1](https://github.com/RickDB/PlexAniSync/blob/master/Examples/Tautulli%20Sync/Tautulli_sync_Step_1.JPG)
