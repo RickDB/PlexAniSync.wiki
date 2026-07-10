@@ -6,7 +6,9 @@ Install Tautulli either directly on your system or via the [Docker container wit
 
 For instructions on installing Tautulli directly on the system, see [here](https://github.com/Tautulli/Tautulli/wiki/Installation).
 
-On Unix-based systems, you will also have to run the following command to install the PlexAniSync dependencies in addition to the Tautulli ones: `sudo pip install -r requirements.txt -t /opt/Tautulli/lib && sudo chown -R tautulli:tautulli /opt/Tautulli/lib`
+You will also need to install the dependencies from the requirements.txt in the same directory as the ones installed by tautulli.
+
+If you've followed the alternative installation instructions for Linux, this can be done with `sudo pip install -r requirements.txt -t /opt/Tautulli/lib && sudo chown -R tautulli:tautulli /opt/Tautulli/lib`
 
 For the `docker run` command for using the Tautulli-PlexAniSync container, read the description of the Dockerhub page linked above.
 
